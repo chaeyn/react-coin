@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --color-background: #ffffff;
+  --color-background-secondary: #f8fafc;
+  --color-primary: #4f1fde;
+  --color-secondary: #9661b7;
+  --color-text: #0f172a;
+  --color-text-gray: #64748b;
+}
+
+.dark {
+  --color-background: #0c0e0f;
+  --color-background-secondary: #181c1e;
+  --color-primary: #4f1fde;
+  --color-secondary: #9661b7;
+  --color-text: #ffffff;
+  --color-text-gray: #a1a1aa;
+}
+
+@layer components {
+  .bg-primary {
+    background-color: var(--color-background);
+  }
+  .bg-secondary {
+    background-color: var(--color-background-secondary);
+  }
+  .bg-accent {
+    background-color: var(--color-primary);
+  }
+  .bg-accent-secondary {
+    background-color: var(--color-secondary);
+  }
+  .text-primary {
+    color: var(--color-text);
+  }
+  .text-gray {
+    color: var(--color-text-gray);
+  }
+  .text-accent {
+    color: var(--color-primary);
+  }
+  .text-accent-secondary {
+    color: var(--color-secondary);
+  }
+}
